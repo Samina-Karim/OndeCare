@@ -1,0 +1,103 @@
+2025-12-16T09:31:48+00:00 | INVALID_MM | file=ohio_Me.csv | registry=999999999999 | mm=99 | yy=99
+2025-12-16T09:31:48+00:00 | INVALID_MM | file=ohio_Mi.csv | registry=32255274114 | mm=41 | yy=14
+2025-12-16T09:31:48+00:00 | INVALID_MM | file=ohio_Mi.csv | registry=321042563014 | mm=30 | yy=14
+2025-12-16T09:31:49+00:00 | INVALID_MM | file=ohio_Mo.csv | registry=401255746011 | mm=60 | yy=11
+2025-12-16T09:31:49+00:00 | INVALID_MM | file=ohio_Pa.csv | registry=321722808012 | mm=80 | yy=12
+2025-12-16T09:31:49+00:00 | INVALID_MM | file=ohio_Qu.csv | registry=322227370071 | mm=0 | yy=71
+2025-12-16T09:31:49+00:00 | INVALID_MM | file=ohio_Re.csv | registry=324345771799 | mm=17 | yy=99
+2025-12-16T09:31:49+00:00 | INVALID_MM | file=ohio_Re.csv | registry=32385376120 | mm=61 | yy=20
+2025-12-16T09:31:49+00:00 | INVALID_MM | file=ohio_Ro.csv | registry=324877011997 | mm=19 | yy=97
+2025-12-16T09:31:49+00:00 | INVALID_MM | file=ohio_Ro.csv | registry=323833970050 | mm=0 | yy=50
+2025-12-16T09:31:49+00:00 | INVALID_MM | file=ohio_Ru.csv | registry=323677031997 | mm=19 | yy=97
+2025-12-16T09:31:49+00:00 | INVALID_MM | file=ohio_Sa.csv | registry=322066822011 | mm=20 | yy=11
+2025-12-16T09:31:49+00:00 | INVALID_MM | file=ohio_Sh.csv | registry=320030904943 | mm=49 | yy=43
+2025-12-16T09:31:50+00:00 | INVALID_MM | file=ohio_St.csv | registry=37651280069 | mm=0 | yy=69
+2025-12-16T09:31:50+00:00 | INVALID_MM | file=ohio_Ta.csv | registry=501082265306 | mm=53 | yy=6
+2025-12-16T09:31:50+00:00 | INVALID_MM | file=ohio_Ti.csv | registry=322293272022 | mm=20 | yy=22
+2025-12-16T09:31:50+00:00 | INVALID_MM | file=ohio_Vi.csv | registry=321476172021 | mm=20 | yy=21
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=400032006100 | mm=61 | yy=0
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=320024350093 | mm=0 | yy=93
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=321140644120 | mm=41 | yy=20
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=040003212001 | mm=20 | yy=1
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=323415009022 | mm=90 | yy=22
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=324995625030 | mm=50 | yy=30
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=321450989060 | mm=90 | yy=60
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=321716062022 | mm=20 | yy=22
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=322225162100 | mm=21 | yy=0
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=322225432010 | mm=20 | yy=10
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=322275619030 | mm=90 | yy=30
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=400000134070 | mm=40 | yy=70
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=323253115311 | mm=53 | yy=11
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=322014109112 | mm=91 | yy=12
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=323856100030 | mm=0 | yy=30
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=320027121993 | mm=19 | yy=93
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=401210125081 | mm=50 | yy=81
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=321476291997 | mm=19 | yy=97
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=323218432022 | mm=20 | yy=22
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=322246434060 | mm=40 | yy=60
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=324320282022 | mm=20 | yy=22
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=060288679092 | mm=90 | yy=92
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=320021257093 | mm=70 | yy=93
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=320026947293 | mm=72 | yy=93
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=037602927196 | mm=71 | yy=96
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=040124755051 | mm=50 | yy=51
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=320973333070 | mm=30 | yy=70
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=320024555469 | mm=54 | yy=69
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=501099664406 | mm=44 | yy=6
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=322429802023 | mm=20 | yy=23
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=999999999999 | mm=99 | yy=99
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=032255274114 | mm=41 | yy=14
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=321042563014 | mm=30 | yy=14
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=401255746011 | mm=60 | yy=11
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=321722808012 | mm=80 | yy=12
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=322227370071 | mm=0 | yy=71
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=032385376120 | mm=61 | yy=20
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=324345771799 | mm=17 | yy=99
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=323833970050 | mm=0 | yy=50
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=324877011997 | mm=19 | yy=97
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=323677031997 | mm=19 | yy=97
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=322066822011 | mm=20 | yy=11
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=320030904943 | mm=49 | yy=43
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=037651280069 | mm=0 | yy=69
+2025-12-16T09:31:51+00:00 | INVALID_MM | file=MERGED | registry=501082265306 | mm=53 | yy=6
+2025-12-16T09:31:52+00:00 | INVALID_MM | file=MERGED | registry=322293272022 | mm=20 | yy=22
+2025-12-16T09:31:52+00:00 | INVALID_MM | file=MERGED | registry=321476172021 | mm=20 | yy=21
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Aa.csv | registry=402238170120 | approval=12/28/2019 | reason=MMYY_MISMATCH expected=1219 got=0120
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Aa.csv | registry=402206630919 | approval=8/31/2019 | reason=MMYY_MISMATCH expected=0819 got=0919
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Aa.csv | registry=402130851218 | approval=8/1/2024 | reason=MMYY_MISMATCH expected=0824 got=1218
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Aa.csv | registry=402013131017 | approval=7/10/2023 | reason=MMYY_MISMATCH expected=0723 got=1017
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Aa.csv | registry=401836250316 | approval=5/1/2024 | reason=MMYY_MISMATCH expected=0524 got=0316
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Aa.csv | registry=401688680914 | approval=12/5/2010 | reason=MMYY_MISMATCH expected=1210 got=0914
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Aa.csv | registry=401485120213 | approval=1/13/2013 | reason=MMYY_MISMATCH expected=0113 got=0213
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Aa.csv | registry=401463081212 | approval=11/30/2012 | reason=MMYY_MISMATCH expected=1112 got=1212
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Aa.csv | registry=401436790912 | approval=8/31/2012 | reason=MMYY_MISMATCH expected=0812 got=0912
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Aa.csv | registry=401248850611 | approval=5/27/2011 | reason=MMYY_MISMATCH expected=0511 got=0611
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Aa.csv | registry=401218870411 | approval=3/31/2011 | reason=MMYY_MISMATCH expected=0311 got=0411
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Aa.csv | registry=400526570806 | approval=1/19/2022 | reason=MMYY_MISMATCH expected=0122 got=0806
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Aa.csv | registry=373540660194 | approval=12/27/1993 | reason=MMYY_MISMATCH expected=1293 got=0194
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Aa.csv | registry=372232571092 | approval=9/26/1992 | reason=MMYY_MISMATCH expected=0992 got=1092
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Aa.csv | registry=371961010292 | approval=1/25/1992 | reason=MMYY_MISMATCH expected=0192 got=0292
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Aa.csv | registry=324284280798 | approval=2/4/2016 | reason=MMYY_MISMATCH expected=0216 got=0798
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Aa.csv | registry=322093810322 | approval=3/26/2024 | reason=MMYY_MISMATCH expected=0324 got=0322
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Aa.csv | registry=321823761212 | approval=12/12/2022 | reason=MMYY_MISMATCH expected=1222 got=1212
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Ab.csv | registry=601911940620 | approval=6/11/2005 | reason=MMYY_MISMATCH expected=0605 got=0620
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Ab.csv | registry=402266700620 | approval=5/31/2020 | reason=MMYY_MISMATCH expected=0520 got=0620
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Ab.csv | registry=402245580220 | approval=1/31/2020 | reason=MMYY_MISMATCH expected=0120 got=0220
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Ab.csv | registry=402219691119 | approval=10/31/2019 | reason=MMYY_MISMATCH expected=1019 got=1119
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Ab.csv | registry=402207280919 | approval=8/29/2019 | reason=MMYY_MISMATCH expected=0819 got=0919
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Ab.csv | registry=402197410819 | approval=7/29/2019 | reason=MMYY_MISMATCH expected=0719 got=0819
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Ab.csv | registry=402197000819 | approval=7/27/2019 | reason=MMYY_MISMATCH expected=0719 got=0819
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Ab.csv | registry=402179250619 | approval=4/13/2020 | reason=MMYY_MISMATCH expected=0420 got=0619
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Ab.csv | registry=402142460219 | approval=1/25/2019 | reason=MMYY_MISMATCH expected=0119 got=0219
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Ab.csv | registry=402140320119 | approval=7/15/2010 | reason=MMYY_MISMATCH expected=0710 got=0119
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Ab.csv | registry=402122211118 | approval=6/26/2005 | reason=MMYY_MISMATCH expected=0605 got=1118
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Ab.csv | registry=402104830918 | approval=8/31/2018 | reason=MMYY_MISMATCH expected=0818 got=0918
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Ab.csv | registry=402102830818 | approval=10/30/2009 | reason=MMYY_MISMATCH expected=1009 got=0818
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Ab.csv | registry=402095050818 | approval=7/28/2018 | reason=MMYY_MISMATCH expected=0718 got=0818
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Ab.csv | registry=402074810518 | approval=6/16/2011 | reason=MMYY_MISMATCH expected=0611 got=0518
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Ab.csv | registry=402064530518 | approval=4/28/2018 | reason=MMYY_MISMATCH expected=0418 got=0518
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Ab.csv | registry=402064370518 | approval=4/27/2018 | reason=MMYY_MISMATCH expected=0418 got=0518
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Ab.csv | registry=402064240518 | approval=4/30/2018 | reason=MMYY_MISMATCH expected=0418 got=0518
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Ab.csv | registry=402063950518 | approval=4/25/2018 | reason=MMYY_MISMATCH expected=0418 got=0518
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Ab.csv | registry=402055340418 | approval=3/31/2018 | reason=MMYY_MISMATCH expected=0318 got=0418
+2025-12-16T09:47:01+00:00 | INVALID_DATE | file=ohio_Ab.csv | registry=402022901217 | approval=11/28/2017 | reason=MMYY_MISMATCH expected=1117 got=1217

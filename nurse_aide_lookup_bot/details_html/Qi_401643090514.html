@@ -1,0 +1,346 @@
+<html lang="en" class="k-webkit k-webkit139"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nurse Aide Registry</title>
+
+    <script>
+        var appRoot = '/';
+    </script>
+
+   
+    
+
+    
+        <link rel="stylesheet">
+<meta name="x-stylesheet-fallback-test" content="" class="k-common-test-class"><script>!function(a,b,c,d){var e,f=document,g=f.getElementsByTagName("SCRIPT"),h=g[g.length-1].previousElementSibling,i=f.defaultView&&f.defaultView.getComputedStyle?f.defaultView.getComputedStyle(h):h.currentStyle;if(i&&i[a]!==b)for(e=0;e<c.length;e++)f.write('<link href="'+c[e]+'" '+d+"/>")}("opacity","0",["/lib/kendo-ui/styles/kendo.common-bootstrap.min.css"], "rel=\u0022stylesheet\u0022 ");</script><link href="/lib/kendo-ui/styles/kendo.common-bootstrap.min.css" rel="stylesheet">
+
+        <link rel="stylesheet">
+<meta name="x-stylesheet-fallback-test" content="" class="k-theme-test-class"><script>!function(a,b,c,d){var e,f=document,g=f.getElementsByTagName("SCRIPT"),h=g[g.length-1].previousElementSibling,i=f.defaultView&&f.defaultView.getComputedStyle?f.defaultView.getComputedStyle(h):h.currentStyle;if(i&&i[a]!==b)for(e=0;e<c.length;e++)f.write('<link href="'+c[e]+'" '+d+"/>")}("opacity","0",["/lib/kendo-ui/styles/kendo.bootstrap.min.css"], "rel=\u0022stylesheet\u0022 ");</script><link href="/lib/kendo-ui/styles/kendo.bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="/css/site.min.css?v=OmWRl6rCZgN3Yw2TVgiHj5vwJpMn-VU9vl-dg88H9UM">
+
+        <script src="/js/site.min.js?v=co4s8dSIa_KXaKVJPZ4zC1jVtX7Spykr4CQAsjDJce8"></script>
+        <script>
+        </script>
+<script>(window.kendo||document.write("\u003Cscript src=\u0022/lib/kendo-ui/js/kendo.all.min.js\u0022\u003E\u003C/script\u003E"));</script><script src="/lib/kendo-ui/js/kendo.all.min.js"></script>
+        <script>
+        </script>
+<script>(kendo.data.transports['aspnetmvc-ajax']||document.write("\u003Cscript src=\u0022/lib/kendo-ui/js/kendo.aspnetmvc.min.js\u0022\u003E\u003C/script\u003E"));</script><script src="/lib/kendo-ui/js/kendo.aspnetmvc.min.js"></script>
+    
+  
+    
+</head>
+<body>
+    <input name="__RequestVerificationToken" type="hidden" value="CfDJ8GzvHUWCmL5IrEFRnTnx9fU59Fx0FPBwRw2ABYm1anXP5eND9v-Cs6NUZssXQj01u7OhqJp8AsoZ2t5W6Qvdvu_WZgHAgTjuW5DBMyeupLjEG6VCuKZ-x8_alZxF-dEA2jfd-UT90ufgWkRkUCnPJSE">
+    <div class="container-fluid" style="width: 90%;">
+        <div class="row">
+            <div class="odh-logo col-md-6 col-sm-6 col-xs-6">
+                <img src="/images/ODH logo 2019 .png" alt="Left Image" style="position: absolute;top: 0; left: 50;">
+            </div>
+            <div class="col-md-6 col-sm-6 col-xs-6" style="text-align:right">
+                <img src="/images/Right Banner.png" background-position="left" style="top: 0; right: 0;">
+            </div>
+        </div>
+           
+        <ul id="navigationMenu" name="navigationMenu" data-role="menu" class="k-widget k-reset k-header k-menu k-menu-horizontal" tabindex="0" role="menubar">
+
+            
+                <li class="k-item k-menu-item k-state-default k-first k-last" role="menuitem"><a class="k-link k-menu-link" href="https://odh.ohio.gov/wps/portal/gov/odh/know-our-programs/nurse-aide-registry/nurseaideregistry">Home</a></li>
+                
+                    
+            
+
+        </ul><script>kendo.syncReady(function(){jQuery("#navigationMenu").kendoMenu({"direction":"bottom","orientation":"horizontal","closeOnClick":true});});</script>
+        <div id="resultDiv" class="text-success" style="height: 20px;padding-top: 10px;"></div>
+        <div class="container-fluid" style="width:90%">
+            <main role="main" class="pb-3">
+                <div id="divPublicFacilitySearchValidationSummary" style="display: none" class="isa_success"></div>
+<div id="divPublicNurseAideSearch" style="display: none;">
+    <div style="text-align:center"> <h2>Nurse Aide Search</h2></div>
+
+    <fieldset id="publicFacilitynurseAideSearch" name="publicFacilitynurseAideSearch" aria-label="publicFacilitynurseAideSearch">
+        <legend>Nurse Aide Search</legend>
+
+
+
+
+        
+
+<div class="form-group row">
+    <div class=" col-lg-5">
+        <label class="col-form-label" style="font-weight: bold"> Search by Registry Number</label>
+
+    </div>
+</div>
+<div class="form-group row">
+    <div class=" col-lg-2">
+        <label class="col-form-label" for="RegistryNumber">Registry Number</label>
+
+        <span class="k-widget k-maskedtextbox form-control" style=""><input class="form-control k-textbox" data-val="true" data-val-length="The Registry Number cannot be more than 12 characters." data-val-length-max="12" id="RegistryNumber" name="RegistryNumber" value="" data-role="maskedtextbox" autocomplete="off" style="width: 100%;"><span class="k-icon k-i-warning"></span></span><script>kendo.syncReady(function(){jQuery("#RegistryNumber").kendoMaskedTextBox({"rules":{}});});</script>
+    </div>
+</div>
+<div class="form-group row">
+    <div class=" col-lg-8">
+        <label class="col-form-label">
+            * The Registry Number search option requires the full registry number to be entered.
+            The search result will return an exact match.
+        </label>
+
+    </div>
+</div>
+<div class="form-group row" style="font-weight:bold;text-align:center">
+    <div class=" col-lg-5">
+        <label class="col-form-label" style="font-weight: bold"> OR </label>
+
+    </div>
+</div>
+<div class="form-group row">
+    <div class=" col-lg-5">
+        <label class="col-form-label" style="font-weight: bold"> Search by Last Name AND First Name or last 4 digits of the SSN</label>
+
+    </div>
+</div>
+<div class="form-group row">
+    <div class="col-lg-2">
+        <label class="col-form-label" for="LastName">Last Name</label>
+
+        <span class="k-widget k-maskedtextbox form-control" style=""><input class="form-control k-textbox" data-val="true" data-val-length="The Last Name cannot be more than 50 characters." data-val-length-max="50" id="LastName" name="LastName" value="" data-role="maskedtextbox" autocomplete="off" style="width: 100%;"><span class="k-icon k-i-warning"></span></span><script>kendo.syncReady(function(){jQuery("#LastName").kendoMaskedTextBox({"rules":{}});});</script>
+    </div>
+
+    <div class="col-lg-3">
+        <label class="col-form-label" for="FirstName">First Name</label>
+
+        <span class="k-widget k-maskedtextbox form-control" style=""><input class="form-control k-textbox" data-val="true" data-val-length="The First Name cannot be more than 50 characters." data-val-length-max="50" id="FirstName" name="FirstName" value="" data-role="maskedtextbox" autocomplete="off" style="width: 100%;"><span class="k-icon k-i-warning"></span></span><script>kendo.syncReady(function(){jQuery("#FirstName").kendoMaskedTextBox({"rules":{}});});</script>
+    </div>
+
+    <div class="col-lg-2">
+        <label class="col-form-label" for="SSN">SSN (Last 4 Digits)</label>
+
+        <span class="k-widget k-maskedtextbox form-control" style=""><input class="form-control k-textbox" data-val="true" data-val-length="The Social Security Number cannot be more than 4 characters." data-val-length-max="4" id="SSN" name="SSN" value="" data-role="maskedtextbox" autocomplete="off" style="width: 100%;"><span class="k-icon k-i-warning"></span></span><script>kendo.syncReady(function(){jQuery("#SSN").kendoMaskedTextBox({"mask":"0000","unmaskOnPost":true,"rules":{}});});</script>
+    </div>
+</div>
+<div class="form-group row">
+    <div class=" col-lg-8">
+        <label class="col-form-label">
+            * The Last Name and First Name or SSN search option allows for partial search values to be entered.
+            The search results will return the closest matches for the values entered.
+        </label>
+
+    </div>
+</div>
+
+<script>
+    $(document).ready(function () {
+        $('#RegistryNumber').change(function () {         
+            Public.registryNumberChange();
+        });
+        $('#LastName').change(function () {
+            Public.otherChange();
+        });
+        $('#FirstName').change(function () {
+            Public.otherChange();
+        });
+        $('#SSN').change(function () {
+            Public.otherChange();
+        });
+
+    });
+</script>
+        <div class="form-group row">
+            <div class="col-sm-12 text-right">
+                <button id="btPublicNurseAideSearch" name="Search" onclick="Public.nurseAidesearch()" type="button" class="btn btn-primary">Search</button>
+                <button id="btPublicNurseAideReset" name="Reset" onclick="Public.nurseAidereset()" type="reset" class="btn btn-secondary">Reset</button>
+            </div>
+        </div>
+    </fieldset>
+</div>
+
+<div id="divpublicNurseAideSearchResultgrid" style="display: none;">
+    
+        <div style="text-align:center"> <h2>Search Results</h2></div>
+        <div id="publicNurseAideGrid" name="publicNurseAideGrid" data-role="grid" class="k-grid k-widget k-grid-display-block k-reorderable" style="">
+            
+            <columns>
+                <column>
+                <column>
+                <column>
+                <column>
+                <column>
+
+                <column>
+                    
+                </column>
+            </column></column></column></column></column></columns>
+
+            
+            
+            
+            
+        <div class="k-grid-header" style="padding-right: 0px;"><div class="k-grid-header-wrap k-auto-scrollable"><table role="grid"><colgroup><col style="width:150px"><col><col style="width:150px"><col><col></colgroup><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader" data-field="RegistryInternalId" aria-haspopup="true" rowspan="1" data-title="Nurse Aide Registry Id" data-index="0" id="74b0100e-a124-4735-93a1-c059d02331cb" style="display:none" class="k-header k-with-icon k-filterable" data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter" tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#">Nurse Aide Registry Id</a></th><th scope="col" role="columnheader" data-field="RegistryNumber" aria-haspopup="true" rowspan="1" data-title="Registry Number" data-index="1" id="148127a2-8c9d-49cd-a96f-93b45bcf051d" class="k-header k-with-icon k-filterable" data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter" tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#">Registry Number</a></th><th scope="col" role="columnheader" data-field="Name" aria-haspopup="true" rowspan="1" data-title="Name" data-index="2" id="18e0e4b9-54bd-4c1d-b19c-4b4a3c598258" class="k-header k-with-icon k-filterable" data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter" tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#">Name</a></th><th scope="col" role="columnheader" data-field="FacilityName" aria-haspopup="true" rowspan="1" data-title="LAST KNOWN EMPLOYER" data-index="3" id="5d189c14-d075-4af2-aeae-5588abedde1f" class="k-header k-with-icon k-filterable" data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter" tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#">LAST KNOWN EMPLOYER</a></th><th scope="col" role="columnheader" data-field="MailCity" aria-haspopup="true" rowspan="1" data-title="	EMPLOYER COUNTY" data-index="4" id="5d360c9c-040c-489d-b234-57cd8aa60fa9" class="k-header k-with-icon k-filterable" data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter" tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#">	EMPLOYER COUNTY</a></th><th scope="col" id="fb899c8b-bcd1-43e9-9bfa-e8ac10d0863a" rowspan="1" data-index="5" class="k-header" data-role="droptarget">Actions</th></tr></thead></table></div></div><div class="k-grid-content k-auto-scrollable"><table role="grid" data-role="selectable" class="k-selectable"><colgroup><col style="width:150px"><col><col style="width:150px"><col><col></colgroup><tbody role="rowgroup"><tr class="k-master-row" data-uid="2b3ee2eb-6a69-42be-93f5-6089f8d1bf41" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">924340</td><td data-field="RegistryNumber" class="" role="gridcell">603005450325</td><td data-field="Name" class="" role="gridcell">QIARA TOWNSEND</td><td data-field="FacilityName" class="" role="gridcell"></td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="760bca3d-b60a-462d-9f15-84e52b1ca482" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">925158</td><td data-field="RegistryNumber" class="" role="gridcell">602898260425</td><td data-field="Name" class="" role="gridcell">QIANA PATTERSON</td><td data-field="FacilityName" class="" role="gridcell"></td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="2d52ca40-ef1d-49d9-8085-379f85d4a912" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">171865</td><td data-field="RegistryNumber" class="" role="gridcell">602486161022</td><td data-field="Name" class="" role="gridcell">QIANA FERGUSON</td><td data-field="FacilityName" class="" role="gridcell">LINCOLN CRAWFORD CARE CENTER</td><td data-field="MailCity" class="" role="gridcell">CINCINNATI</td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="e788ce05-57ff-403b-abbd-b64e0519accd" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">889416</td><td data-field="RegistryNumber" class="" role="gridcell">602471490922</td><td data-field="Name" class="" role="gridcell">QIASHA HAYES</td><td data-field="FacilityName" class="" role="gridcell">THE CHATEAU AT MOUNTAIN CREST NURSING &amp; REHAB CTR</td><td data-field="MailCity" class="" role="gridcell">CINCINNATI</td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="78ebad0c-9077-4ca0-9ba9-c051a2f9b60b" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">881109</td><td data-field="RegistryNumber" class="" role="gridcell">601788021121</td><td data-field="Name" class="" role="gridcell">QIANA DAVIS</td><td data-field="FacilityName" class="" role="gridcell">ROCKY RIVER HEALTHCARE OF WESTPARK</td><td data-field="MailCity" class="" role="gridcell">CLEVELAND</td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="187d283e-d40e-4dfc-95a4-85b6f9913135" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">276410</td><td data-field="RegistryNumber" class="" role="gridcell">501126910606</td><td data-field="Name" class="" role="gridcell">QIANA ALLEN</td><td data-field="FacilityName" class="" role="gridcell">BEECHWOOD HOME FOR INCURABLES</td><td data-field="MailCity" class="" role="gridcell">CINCINNATI</td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="ca818428-f85b-4b00-8501-de768be67227" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">267083</td><td data-field="RegistryNumber" class="" role="gridcell">501070630106</td><td data-field="Name" class="" role="gridcell">QIANA HUNTER</td><td data-field="FacilityName" class="" role="gridcell">CANFIELD HEALTHCARE CENTER</td><td data-field="MailCity" class="" role="gridcell">YOUNGSTOWN</td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="794d93e5-c3a8-4e1a-8fbf-904fe68c5e2a" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">818758</td><td data-field="RegistryNumber" class="" role="gridcell">402093670718</td><td data-field="Name" class="" role="gridcell">QIARA DIXON</td><td data-field="FacilityName" class="" role="gridcell">CYPRESS POINTE HEALTH CAMPUS</td><td data-field="MailCity" class="" role="gridcell">ENGLEWOOD</td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="27a9d3da-75e8-4e65-ac2d-f755394c5490" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">482141</td><td data-field="RegistryNumber" class="" role="gridcell">401643090514</td><td data-field="Name" class="" role="gridcell">QIANA WIGGINS ALEXANDER</td><td data-field="FacilityName" class="" role="gridcell">MISCELLANEOUS EMPLOYMENT</td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="2ac4bdf0-94d0-4437-8a55-d39141ae5965" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">406595</td><td data-field="RegistryNumber" class="" role="gridcell">401584971113</td><td data-field="Name" class="" role="gridcell">QIANA JONES</td><td data-field="FacilityName" class="" role="gridcell">ALTERCARE OF CUYAHOGA FALLS CTR FOR REHAB &amp; NURSIN</td><td data-field="MailCity" class="" role="gridcell">CUYAHOGA FALLS</td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="e48c2dd0-2ce8-41ec-941d-d3f726ce03da" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">402286</td><td data-field="RegistryNumber" class="" role="gridcell">401542050613</td><td data-field="Name" class="" role="gridcell">QIANA KACZKA</td><td data-field="FacilityName" class="" role="gridcell">ADMIRAL’S POINTE NURSING &amp; REHABILITATION</td><td data-field="MailCity" class="" role="gridcell">HURON</td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="a591d77f-d9b5-46bd-806c-c8e36dd9decf" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">391927</td><td data-field="RegistryNumber" class="" role="gridcell">401434840812</td><td data-field="Name" class="" role="gridcell">QIANA DANZY</td><td data-field="FacilityName" class="" role="gridcell"></td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="ca667b82-b35a-4f15-b1b5-e0a6fba3b02d" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">375209</td><td data-field="RegistryNumber" class="" role="gridcell">401267950711</td><td data-field="Name" class="" role="gridcell">QIANA HALL</td><td data-field="FacilityName" class="" role="gridcell"></td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="079dd285-0861-4b02-a801-3516a132e9bf" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">285899</td><td data-field="RegistryNumber" class="" role="gridcell">400546671006</td><td data-field="Name" class="" role="gridcell">QIANA BYERS</td><td data-field="FacilityName" class="" role="gridcell"></td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="caf6dcf8-f65f-4cb6-86fc-11f8c9395c1c" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">239025</td><td data-field="RegistryNumber" class="" role="gridcell">400414261004</td><td data-field="Name" class="" role="gridcell">QIANA THOMAS</td><td data-field="FacilityName" class="" role="gridcell"></td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="e135999d-7b90-4f81-b8db-d952cb9a8ebc" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">236875</td><td data-field="RegistryNumber" class="" role="gridcell">400400230804</td><td data-field="Name" class="" role="gridcell">QIANA HARLEM</td><td data-field="FacilityName" class="" role="gridcell">PEARLVIEW REHAB &amp; WELLNESS CTR</td><td data-field="MailCity" class="" role="gridcell">BRUNSWICK</td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="7815c3d8-e6ec-48e5-b534-63abbf55ba00" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">233631</td><td data-field="RegistryNumber" class="" role="gridcell">400379280704</td><td data-field="Name" class="" role="gridcell">QIAUNA PENLAND</td><td data-field="FacilityName" class="" role="gridcell"></td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="20630323-924b-464a-8bfe-1885eec7eda8" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">233476</td><td data-field="RegistryNumber" class="" role="gridcell">400378080704</td><td data-field="Name" class="" role="gridcell">QING FU</td><td data-field="FacilityName" class="" role="gridcell"></td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="bbc32baa-a63b-48ac-ad41-5da953f06e15" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">218183</td><td data-field="RegistryNumber" class="" role="gridcell">400278060803</td><td data-field="Name" class="" role="gridcell">QIANA BUCK</td><td data-field="FacilityName" class="" role="gridcell">HOSPITALS AND VETERANS HOMES</td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="08636d09-f4e2-4a94-b2a5-383cc00c7c09" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">217515</td><td data-field="RegistryNumber" class="" role="gridcell">400272790803</td><td data-field="Name" class="" role="gridcell">QIANA MCGOUGH</td><td data-field="FacilityName" class="" role="gridcell">CARECORE AT MARY SCOTT</td><td data-field="MailCity" class="" role="gridcell">DAYTON</td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="e8ac285c-f57d-47e0-aab4-ecc90dc20da5" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">212824</td><td data-field="RegistryNumber" class="" role="gridcell">400238680503</td><td data-field="Name" class="" role="gridcell">QIANA PARKER</td><td data-field="FacilityName" class="" role="gridcell">BROADWAY CARE CENTER OF MAPLE HEIGHTS</td><td data-field="MailCity" class="" role="gridcell">MAPLE HEIGHTS</td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="dcf9afc5-13b4-4728-934d-9f557d381dd6" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">185754</td><td data-field="RegistryNumber" class="" role="gridcell">400010850801</td><td data-field="Name" class="" role="gridcell">QIANA REEVES</td><td data-field="FacilityName" class="" role="gridcell">LEGACY WILLOUGHBY</td><td data-field="MailCity" class="" role="gridcell">WILLOUGHBY</td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="80a9b7ca-df32-479b-ba6a-c4568b03e8bc" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">102955</td><td data-field="RegistryNumber" class="" role="gridcell">378318230799</td><td data-field="Name" class="" role="gridcell">QIANA MARTIN</td><td data-field="FacilityName" class="" role="gridcell">METROHEALTH SYSTEM</td><td data-field="MailCity" class="" role="gridcell">CLEVELAND</td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="072d9c5e-ea83-46fb-b9cf-77edf9a39fe4" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">173076</td><td data-field="RegistryNumber" class="" role="gridcell">378210050800</td><td data-field="Name" class="" role="gridcell">QIANA POINDEXTER</td><td data-field="FacilityName" class="" role="gridcell">NATIONWIDE CHILDREN'S HOSPITAL</td><td data-field="MailCity" class="" role="gridcell">COLUMBUS</td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="e31687f1-7027-4221-9472-3a752f4f1488" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">100924</td><td data-field="RegistryNumber" class="" role="gridcell">378147370599</td><td data-field="Name" class="" role="gridcell">QIANA WILLIAMS</td><td data-field="FacilityName" class="" role="gridcell">TEMPORARY AGENCIES</td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="418314b7-72d5-4e8a-9340-bd691f375ada" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">98479</td><td data-field="RegistryNumber" class="" role="gridcell">377936040299</td><td data-field="Name" class="" role="gridcell">QIANA MCKINNEY</td><td data-field="FacilityName" class="" role="gridcell">OUT OF STATE LTCF</td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="54d38e8a-c23c-49ec-9e68-417d85a78642" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">97152</td><td data-field="RegistryNumber" class="" role="gridcell">377898131298</td><td data-field="Name" class="" role="gridcell">QIANA GENTRY</td><td data-field="FacilityName" class="" role="gridcell">MISCELLANEOUS EMPLOYMENT</td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="e97b8e09-e0cc-48be-af23-1c00d45dfb79" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">78571</td><td data-field="RegistryNumber" class="" role="gridcell">376724030897</td><td data-field="Name" class="" role="gridcell">QIANA BROWN</td><td data-field="FacilityName" class="" role="gridcell">ASTORIA PLACE OF CINCINNATI</td><td data-field="MailCity" class="" role="gridcell">CINCINNATI</td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="ba14f4e2-62a5-4dae-8503-2cfa27a71c10" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">72605</td><td data-field="RegistryNumber" class="" role="gridcell">376334820397</td><td data-field="Name" class="" role="gridcell">QIANA MCCLENDON</td><td data-field="FacilityName" class="" role="gridcell">TESTING</td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="7a50bcbd-080a-4766-8c91-c454432a88ea" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">69287</td><td data-field="RegistryNumber" class="" role="gridcell">376162820197</td><td data-field="Name" class="" role="gridcell">QIANA COLE</td><td data-field="FacilityName" class="" role="gridcell">PARK CENTER HEALTHCARE AND REHABILITATION </td><td data-field="MailCity" class="" role="gridcell">YOUNGSTOWN</td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="aefef213-4007-4ec6-bead-290c15edfa91" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">48023</td><td data-field="RegistryNumber" class="" role="gridcell">375022860895</td><td data-field="Name" class="" role="gridcell">QIANA LAURY</td><td data-field="FacilityName" class="" role="gridcell">DANRIDGES BURGUNDI MANOR</td><td data-field="MailCity" class="" role="gridcell">YOUNGSTOWN</td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="570934fe-4f23-4c8c-9a9e-a6d143b54f21" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">143477</td><td data-field="RegistryNumber" class="" role="gridcell">374786200595</td><td data-field="Name" class="" role="gridcell">QIANA HODGES</td><td data-field="FacilityName" class="" role="gridcell">TESTING</td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="02e99de9-66b8-4236-909c-abd653894f53" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">39559</td><td data-field="RegistryNumber" class="" role="gridcell">374480880195</td><td data-field="Name" class="" role="gridcell">QIAN NING</td><td data-field="FacilityName" class="" role="gridcell">WOOD HAVEN HEALTH CARE SENIOR LIVING &amp; REHAB</td><td data-field="MailCity" class="" role="gridcell">BOWLING GREEN</td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="d41789e6-6df1-4d51-9924-f0d61e1c8cd3" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">38645</td><td data-field="RegistryNumber" class="" role="gridcell">374381401294</td><td data-field="Name" class="" role="gridcell">QIN CHEN</td><td data-field="FacilityName" class="" role="gridcell">PARK EAST CARE AND REHAB CENTER</td><td data-field="MailCity" class="" role="gridcell">BEACHWOOD</td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="a94fe689-abf6-4124-94b0-9fc7fb9ba8ba" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">588268</td><td data-field="RegistryNumber" class="" role="gridcell">322264591115</td><td data-field="Name" class="" role="gridcell">QIANA MATTHEWS</td><td data-field="FacilityName" class="" role="gridcell">ARBORS AT OREGON</td><td data-field="MailCity" class="" role="gridcell">OREGON</td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="700167dd-6204-434c-92be-b04c2643a892" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">271495</td><td data-field="RegistryNumber" class="" role="gridcell">322244440406</td><td data-field="Name" class="" role="gridcell">QIANA HUGHES</td><td data-field="FacilityName" class="" role="gridcell">CAPITAL CITY GARDENS REHABILITATION AND NURSING CE</td><td data-field="MailCity" class="" role="gridcell">COLUMBUS</td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="d1c79c47-3021-4962-b458-fc0232f41c7c" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">929796</td><td data-field="RegistryNumber" class="" role="gridcell">321690320725</td><td data-field="Name" class="" role="gridcell">QIANA PORTLEY STEWARD </td><td data-field="FacilityName" class="" role="gridcell"></td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr></tbody></table></div><div class="k-pager-wrap k-grid-pager k-widget k-floatwrap k-pager-sm" data-role="pager"><a href="#" aria-label="Go to the first page" title="Go to the first page" class="k-link k-pager-nav k-pager-first k-state-disabled" data-page="1" tabindex="-1"><span class="k-icon k-i-arrow-end-left"></span></a><a href="#" aria-label="Go to the previous page" title="Go to the previous page" class="k-link k-pager-nav k-state-disabled" data-page="1" tabindex="-1"><span class="k-icon k-i-arrow-60-left"></span></a><div class="k-pager-numbers-wrap"><select class="k-dropdown" aria-label="dropdown1" title="dropdown1"><option value="1" selected="selected">1</option></select><ul class="k-pager-numbers"><li><span class="k-link k-state-selected">1</span></li></ul></div><a href="#" aria-label="Go to the next page" title="Go to the next page" class="k-link k-pager-nav k-state-disabled" data-page="1" tabindex="-1"><span class="k-icon k-i-arrow-60-right"></span></a><a href="#" aria-label="Go to the last page" title="Go to the last page" class="k-link k-pager-nav k-pager-last k-state-disabled" data-page="1" tabindex="-1"><span class="k-icon k-i-arrow-end-right"></span></a><span class="k-pager-sizes k-label"><span title="dropdown1" class="k-widget k-dropdown" unselectable="on" role="listbox" aria-haspopup="true" aria-expanded="false" tabindex="0" aria-owns="8603ffad-de63-460b-aa35-0d5e6a77b099_listbox" aria-live="polite" aria-disabled="false" aria-readonly="false" aria-busy="false" aria-label="dropdown1" aria-activedescendant="d7fc8957-0b84-4bd5-8190-c344fccf0adf" style=""><span unselectable="on" class="k-dropdown-wrap k-state-default"><span unselectable="on" class="k-input">200</span><span unselectable="on" class="k-select" aria-label="select"><span class="k-icon k-i-arrow-60-down"></span></span></span><select data-role="dropdownlist" aria-label="200" style="display: none;"><option value="20">20</option><option value="30">30</option><option value="40">40</option><option value="50">50</option><option value="100">100</option><option value="200">200</option></select></span>items per page</span><a href="#" class="k-pager-refresh k-link" title="Refresh" aria-label="Refresh"><span class="k-icon k-i-reload"></span></a><span class="k-pager-info k-label">1 - 37 of 37 items</span></div></div><script>kendo.syncReady(function(){jQuery("#publicNurseAideGrid").kendoGrid({"pageable":{"buttonCount":10,"refresh":true,"pageSizes":[20,30,40,50,100,200]},"reorderable":true,"sortable":true,"selectable":"true","filterable":true,"columns":[{"field":"RegistryInternalId","title":"Nurse Aide Registry Id","attributes":{"class":"primary-key"},"hidden":true},{"field":"RegistryNumber","title":"Registry Number","width":150},{"field":"Name","title":"Name"},{"field":"FacilityName","title":"LAST KNOWN EMPLOYER","width":150},{"field":"MailCity","title":"\tEMPLOYER COUNTY"},{"command":[{"name":"Details","className":"btnTooltip","text":"Details","click":function(e){Public.openPublicNurseAideDetails(e, 'RegistryInternalId')}}],"title":"Actions"}],"dataSource":{"page":1,"pageSize":10,"schema":{"data":"Data","errors":"Errors","total":"Total"},"serverAggregates":true,"serverFiltering":true,"serverGrouping":true,"serverPaging":true,"serverSorting":true,"transport":{"read":{"type":"post","url":"/Public/PublicNurseAideSearch_Read","data":Public.publicNurseAidesearchGridData}},"type":(function(){if(kendo.data.transports['aspnetmvc-ajax']){return 'aspnetmvc-ajax';} else{throw new Error('The kendo.aspnetmvc.min.js script is not included.');}})()}});});</script>
+ 
+</div>
+<div id="divpublicNurseAideSearchResult" style=""><input type="hidden" data-val="true" data-val-number="The field RegistryInternalId must be a number." data-val-required="The RegistryInternalId field is required." id="RegistryInternalId" name="RegistryInternalId" value="482141.00">
+<input type="hidden" id="FacilityID" name="FacilityID" value="NAR0003">
+<fieldset id="publicNurseAidedetails">
+    <div style="text-align:center"> <h2>Search Results</h2></div>
+    <div class="form-group row">
+        <div class="col-sm-12 text-right">
+            <button id="btPublicNurseAideSearch" name="NewSearch" onclick="Public.newNurseAidesearch()" type="button" class="btn btn-primary">New Search</button>
+            <button id="btNurseAideShowListResults" name="ShowList" onclick="Public.NurseAideShowListResults()" type="reset" class="btn btn-secondary">Show List Results</button>
+            <button id="btPublicFacilityPrint" name="Print" onclick="Public.printPublicNurseAideReportPdf('/Public/PrintPublicNurseAideReport?registryNumber=401643090514')" type="reset" class="btn btn-secondary">Printer Friendly Version </button>
+        </div>
+    </div>
+    
+        <fieldset id="publicNurseAide">
+
+
+        <legend> Nurse Aide Details</legend>
+
+
+        <div class="row pb-1">
+            <div class="col-sm-3 pb-1">
+                <label class="control-label" style="font-weight: bold;" for="Name">Registry Number:</label>
+                <span>401643090514</span>
+
+            </div>
+
+        </div>
+        <div class="row pb-1">
+            <div class="col-sm-3 pb-1">
+                <label class="control-label" style="font-weight: bold;" for="Name">Name:</label>
+                <span>QIANA WIGGINS ALEXANDER</span>
+
+            </div>
+
+        </div>
+        <div class="row pb-1">
+            <div class="col-sm-3 pb-1">
+                <label class="control-label" style="font-weight: bold;" for="Name">Last Known Employer:</label>
+                <span>MISCELLANEOUS EMPLOYMENT</span>
+
+            </div>
+
+        </div>
+        <div class="row pb-1">
+            <div class="col-sm-3 pb-1">
+                <label class="control-label" style="font-weight: bold;" for="Name">Employer County:</label>
+                <span>UNKNOWN</span>
+
+            </div>
+
+        </div>
+        <div class="row pb-1">
+            <div class="col-sm-3 pb-1">
+                <label class="control-label" style="font-weight: bold;" for="Name">Original Approval Date:</label>
+                <span>5/5/2014</span>
+
+            </div>
+
+        </div>
+        <div class="row pb-1">
+            <div class="col-sm-3 pb-1">
+                <label class="control-label" style="font-weight: bold;" for="Name">Expires:</label>
+                <span>1/23/2026</span>
+
+            </div>
+
+        </div>
+        <div class="row pb-1">
+            <div class="col-sm-3 pb-1">
+                <label class="control-label" style="font-weight: bold;" for="Name">Eligible to Work:</label>
+                <span style="color:black;">YES</span>
+
+            </div>
+
+        </div>
+        <div class="row pb-1">
+            <div class="col-sm-3 pb-1">
+                <label class="control-label" style="font-weight: bold;" for="Name">Registry Status:</label>
+            <span style="color:black;">IN Good Standing</span>
+
+            </div>
+
+        </div>
+        <div class="row pb-1">
+            <div class="col-sm-12 pb-1">
+
+                <span style="color:red;"></span>
+
+            </div>
+
+        </div>
+    </fieldset>
+   
+
+    <fieldset>
+        <div class="row pb-1">
+            <div class="col-sm-12 pb-1">
+                <span>
+                    All candidates are required to pass the written/oral and skills competency examination in order to be placed
+                    on the registry. As of January 1, 1990, the Ohio Nurse Aide Training and Competency Evaluation Program (NATCEP)
+                    requires a minimum of 75 hours which includes 16 hours of classroom instruction and 59 hours of combination
+                    of classroom and clinical experience in order to work in Ohio’s Long Term Care Facilities.
+                </span>
+
+            </div>
+        </div>
+    </fieldset>
+</fieldset>
+</div>
+
+<script>
+
+
+
+    $(document).ready(function () {
+        var i = 1;
+        $(".k-dropdown").attr({
+            "aria-label": "dropdown" + i,
+            "title": "dropdown" + i
+        });
+
+
+    });
+
+</script>
+            </main>
+        </div>
+    </div>
+
+    
+    <footer class="footer-stlye">Ohio Department of Health, 246 N. High St, Columbus, Ohio 43215</footer>
+
+
+<style>
+    .footer-stlye
+    {
+        text-align:center
+    }
+</style>
+<script type="text/javascript">
+        var appRoot = '/';
+
+        setTimeout(function () {
+            var curdmessage = $(".isa_success");
+            if (curdmessage.length > 0) {
+                curdmessage.hide();
+            }
+        }, 5000);
+        $(document).ready(function () {
+           ShowHideBanner();
+        });
+
+
+        $.ajaxSetup({
+            beforeSend: function (xhdr) {
+                if (this.type == "POST")
+                {
+                    xhdr.setRequestHeader("RequestVerificationToken",
+
+                        $('[name=__RequestVerificationToken]').val());
+                }
+
+
+            }
+        });
+
+</script><div class="k-list-container k-popup k-group k-reset" id="8603ffad-de63-460b-aa35-0d5e6a77b099-list" data-role="popup" aria-hidden="true" style="display: none; position: absolute;"><div class="k-group-header" style="display:none"></div><div class="k-list-scroller" unselectable="on"><ul unselectable="on" class="k-list k-reset" tabindex="-1" aria-hidden="true" id="8603ffad-de63-460b-aa35-0d5e6a77b099_listbox" aria-live="off" data-role="staticlist" role="listbox"><li tabindex="-1" role="option" unselectable="on" class="k-item" aria-selected="false" data-offset-index="0">20</li><li tabindex="-1" role="option" unselectable="on" class="k-item" aria-selected="false" data-offset-index="1">30</li><li tabindex="-1" role="option" unselectable="on" class="k-item" aria-selected="false" data-offset-index="2">40</li><li tabindex="-1" role="option" unselectable="on" class="k-item" aria-selected="false" data-offset-index="3">50</li><li tabindex="-1" role="option" unselectable="on" class="k-item" aria-selected="false" data-offset-index="4">100</li><li tabindex="-1" role="option" unselectable="on" class="k-item k-state-focused k-state-selected" aria-selected="true" data-offset-index="5" id="d7fc8957-0b84-4bd5-8190-c344fccf0adf">200</li></ul></div><div class="k-nodata" style="display:none"><div>No data found.</div></div></div><div class="k-overlay" style="display: none; z-index: 10002; opacity: 0;"></div><div class="k-widget k-window k-state-focused" data-role="draggable" style="visibility: visible; padding-top: 31px; min-width: 30%; min-height: 50px; max-width: 50%; display: none; left: 477.75px; top: 366px; z-index: 10003; transform: scale(0.7);"><div class="k-window-titlebar" style="margin-top: -31px;"><span class="k-window-title" id="globalAlertWindow_wnd_title">Public Nurse Aide Search</span><div class="k-window-actions"></div></div><div id="globalAlertWindow" data-role="window" class="k-window-content" tabindex="0" role="dialog" aria-labelledby="globalAlertWindow_wnd_title" style=""><table cellpadding="0" cellspacing="0"><tbody><tr><td><div class="alert_warning"></div></td><td><div class="alert-text"> <b style="font-size:19px">Special Note: THE INFORMATION ACCESSIBLE FROM THIS PAGE IS NOT INTENDED FOR LONG TERM CARE FACILITIES REQUIRED BY OAC 3701-17-07.3 TO VERIFY THE STATUS OF A CERTIFIED NURSE AIDE </b> <br><br>Information about nurse aides meeting certification requirements is accurate at the time of initial certification.However, nurse aides are not required to notify the Ohio Department of Health about changes in their information, such as a name change due to marriage or divorce.This system is intended as a convenience to the residents of Ohio for the purpose of obtaining public record information regarding certified nurse aides.No warranty or guarantee is provided or implied through the availability of this system, and no certification of authenticity can be assumed regarding the accuracy of the information provided by the system.Public users will need to use other information sources in connection with the information available from this website to verify the identity of any person listed.<br> <br><p style="font-size:17px;font-style:italic">If you are performing this inquiry on behalf of a Long- Term Care facility, please provide your seven digit Facility ID <a href="../Public/PublicFacilitySearch"> here </a> before proceeding.</p></div></td></tr></tbody></table><div style="float:right;padding:10px"><input class="btn btn-primary" type="button" id="btnContinue" onclick="GlobalAlertDialogClose('Continue' , '' ) " value="Continue">&nbsp;</div></div></div></body></html>

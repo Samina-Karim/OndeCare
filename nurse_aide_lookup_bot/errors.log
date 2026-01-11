@@ -1,0 +1,57 @@
+2025-10-17 06:44:05	Je	602990780325	open_and_extract_details_by_reg	MaxRetryError	HTTPConnectionPool(host='localhost', port=56990): Max retries exceeded with url: /session/f5842d52c8213fd38371bd47999c2733/element (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x12f67a520>: Failed to establish a new connection: [Errno 61] Connection refused'))
+2025-10-23 23:47:21	20251023-233421-1dc0c9	To	323779540302	open_and_extract_details_by_reg		MaxRetryError	HTTPConnectionPool(host='localhost', port=53923): Max retries exceeded with url: /session/3d46303360ee360b6dbb31c3e6c711ba/elements (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x103b91370>: Failed to establish a new connection: [Errno 61] Connection refused'))
+2025-10-24 01:04:15	20251024-010158-9efef9	Ba	501075600206	try_fetch_complete_row		MaxRetryError	HTTPConnectionPool(host='localhost', port=61329): Max retries exceeded with url: /session/ab6b7fbf9f413c3b2fc15f6b9c4c3d6a/elements (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x102b84f30>: Failed to establish a new connection: [Errno 61] Connection refused'))
+2025-10-24 01:04:17	20251024-010158-9efef9	Ba	501075600206	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-10-24 01:23:00	20251024-012108-01ab79	Co	602834290524	try_fetch_complete_row		MaxRetryError	HTTPConnectionPool(host='localhost', port=50987): Max retries exceeded with url: /session/9b35d15f7fe79b9cb69703931e0a0320/elements (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x1048a3df0>: Failed to establish a new connection: [Errno 61] Connection refused'))
+2025-10-24 01:23:14	20251024-012108-01ab79	Co	602834290524	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-10-24 01:23:16	20251024-012108-01ab79	Co	602826440524	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-10-24 01:23:17	20251024-012108-01ab79	Co	602825110125	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-10-24 01:23:18	20251024-012108-01ab79	Co	602823050424	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-10-24 01:23:19	20251024-012108-01ab79	Co	602821740524	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-10-24 01:23:20	20251024-012108-01ab79	Co	602819040624	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-10-24 01:23:21	20251024-012108-01ab79	Co	602817350724	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-10-24 01:23:22	20251024-012108-01ab79	Co	602815890524	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-10-24 01:23:24	20251024-012108-01ab79	Co	602814500524	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-10-24 01:23:25	20251024-012108-01ab79	Co	602812870324	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-10-24 02:55:05	20251024-010537-acdbb1	Kr	321367150524	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-10-24 12:43:47	20251024-111322-e645c0	Sh	372737140193	try_fetch_complete_row		InvalidSessionIdException	Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   chromedriver                        0x00000001026f3cf8 cxxbridge1$str$ptr + 2895872
+1   chromedriver                        0x00000001026ebc34 cxxbridge1$str$ptr + 2862908
+2   chromedriver                        0x00000001022113dc _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 73920
+3   chromedriver                        0x000000010224c4c8 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 315820
+4   chromedriver                        0x0000000102274d0c _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 481776
+5   chromedriver                        0x000000010227401c _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 478464
+6   chromedriver                        0x00000001021e01f8 chromedriver + 98808
+7   chromedriver                        0x00000001026b781c cxxbridge1$str$ptr + 2648868
+8   chromedriver                        0x00000001026badf8 cxxbridge1$str$ptr + 2662656
+9   chromedriver                        0x0000000102698334 cxxbridge1$str$ptr + 2520636
+10  chromedriver                        0x00000001026bb6e0 cxxbridge1$str$ptr + 2664936
+11  chromedriver                        0x0000000102689a80 cxxbridge1$str$ptr + 2461064
+12  chromedriver                        0x00000001021de390 chromedriver + 91024
+13  dyld                                0x0000000192453f28 start + 2236
+2025-10-24 12:43:49	20251024-111322-e645c0	Sh	372737140193	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-11-25 01:33:21	20251124-234110-03c4fd	Ro	400930670609	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-11-25 01:33:23	20251124-234110-03c4fd	Ro	400930510609	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-11-25 01:33:26	20251124-234110-03c4fd	Ro	400930270609	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-11-25 01:33:28	20251124-234110-03c4fd	Ro	400929980609	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-11-25 01:33:30	20251124-234110-03c4fd	Ro	400929410609	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-11-25 01:33:31	20251124-234110-03c4fd	Ro	400929310609	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-11-25 01:33:33	20251124-234110-03c4fd	Ro	400927980609	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-11-25 01:33:35	20251124-234110-03c4fd	Ro	400927330609	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-11-25 01:33:41	20251124-234110-03c4fd	Ro	400927230609	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-11-25 01:33:43	20251124-234110-03c4fd	Ro	400927220609	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-11-25 03:41:29	20251124-232254-5f8b7b	Kr	321367150524	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-11-27 19:20:55	20251127-183708-5d886c	Ti	372238960892	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-11-27 19:20:56	20251127-183708-5d886c	Ti	372238730892	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-11-27 19:20:57	20251127-183708-5d886c	Ti	372232961192	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-11-27 19:20:58	20251127-183708-5d886c	Ti	372231770892	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-11-27 19:20:59	20251127-183708-5d886c	Ti	372219880792	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-11-27 19:21:00	20251127-183708-5d886c	Ti	372213450792	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-11-27 19:21:01	20251127-183708-5d886c	Ti	372213420892	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-11-27 19:21:02	20251127-183708-5d886c	Ti	372199890792	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-11-27 19:21:04	20251127-183708-5d886c	Ti	372198960792	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-11-27 19:21:05	20251127-183708-5d886c	Ti	372197060792	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-11-28 03:50:53	20251128-030008-c56e1d	Kr	321367150524	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-11-28 04:37:31	20251128-040052-e9f074	Kr	321367150524	retry_incomplete_row		Exception	forbidden UNKNOWNs
+2025-11-28 11:29:05	20251128-105612-15f2ef	Kr	321367150524	retry_incomplete_row		Exception	forbidden UNKNOWNs

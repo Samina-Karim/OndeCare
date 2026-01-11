@@ -1,0 +1,346 @@
+<html lang="en" class="k-webkit k-webkit139"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nurse Aide Registry</title>
+
+    <script>
+        var appRoot = '/';
+    </script>
+
+   
+    
+
+    
+        <link rel="stylesheet">
+<meta name="x-stylesheet-fallback-test" content="" class="k-common-test-class"><script>!function(a,b,c,d){var e,f=document,g=f.getElementsByTagName("SCRIPT"),h=g[g.length-1].previousElementSibling,i=f.defaultView&&f.defaultView.getComputedStyle?f.defaultView.getComputedStyle(h):h.currentStyle;if(i&&i[a]!==b)for(e=0;e<c.length;e++)f.write('<link href="'+c[e]+'" '+d+"/>")}("opacity","0",["/lib/kendo-ui/styles/kendo.common-bootstrap.min.css"], "rel=\u0022stylesheet\u0022 ");</script><link href="/lib/kendo-ui/styles/kendo.common-bootstrap.min.css" rel="stylesheet">
+
+        <link rel="stylesheet">
+<meta name="x-stylesheet-fallback-test" content="" class="k-theme-test-class"><script>!function(a,b,c,d){var e,f=document,g=f.getElementsByTagName("SCRIPT"),h=g[g.length-1].previousElementSibling,i=f.defaultView&&f.defaultView.getComputedStyle?f.defaultView.getComputedStyle(h):h.currentStyle;if(i&&i[a]!==b)for(e=0;e<c.length;e++)f.write('<link href="'+c[e]+'" '+d+"/>")}("opacity","0",["/lib/kendo-ui/styles/kendo.bootstrap.min.css"], "rel=\u0022stylesheet\u0022 ");</script><link href="/lib/kendo-ui/styles/kendo.bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="/css/site.min.css?v=OmWRl6rCZgN3Yw2TVgiHj5vwJpMn-VU9vl-dg88H9UM">
+
+        <script src="/js/site.min.js?v=co4s8dSIa_KXaKVJPZ4zC1jVtX7Spykr4CQAsjDJce8"></script>
+        <script>
+        </script>
+<script>(window.kendo||document.write("\u003Cscript src=\u0022/lib/kendo-ui/js/kendo.all.min.js\u0022\u003E\u003C/script\u003E"));</script><script src="/lib/kendo-ui/js/kendo.all.min.js"></script>
+        <script>
+        </script>
+<script>(kendo.data.transports['aspnetmvc-ajax']||document.write("\u003Cscript src=\u0022/lib/kendo-ui/js/kendo.aspnetmvc.min.js\u0022\u003E\u003C/script\u003E"));</script><script src="/lib/kendo-ui/js/kendo.aspnetmvc.min.js"></script>
+    
+  
+    
+</head>
+<body>
+    <input name="__RequestVerificationToken" type="hidden" value="CfDJ8GzvHUWCmL5IrEFRnTnx9fWbTSnZVYkuC-MlL_d6UOXYBY8iXNcG89BMbbcomJUu5GD9g7TlscHnJlVd2UjYBJT6d_e-kWMnOBCCbUq7Vzi4i7JGMBJFroYssNlASiEQU-Of0s7y2wXuCOyISur8OPA">
+    <div class="container-fluid" style="width: 90%;">
+        <div class="row">
+            <div class="odh-logo col-md-6 col-sm-6 col-xs-6">
+                <img src="/images/ODH logo 2019 .png" alt="Left Image" style="position: absolute;top: 0; left: 50;">
+            </div>
+            <div class="col-md-6 col-sm-6 col-xs-6" style="text-align:right">
+                <img src="/images/Right Banner.png" background-position="left" style="top: 0; right: 0;">
+            </div>
+        </div>
+           
+        <ul id="navigationMenu" name="navigationMenu" data-role="menu" class="k-widget k-reset k-header k-menu k-menu-horizontal" tabindex="0" role="menubar">
+
+            
+                <li class="k-item k-menu-item k-state-default k-first k-last" role="menuitem"><a class="k-link k-menu-link" href="https://odh.ohio.gov/wps/portal/gov/odh/know-our-programs/nurse-aide-registry/nurseaideregistry">Home</a></li>
+                
+                    
+            
+
+        </ul><script>kendo.syncReady(function(){jQuery("#navigationMenu").kendoMenu({"direction":"bottom","orientation":"horizontal","closeOnClick":true});});</script>
+        <div id="resultDiv" class="text-success" style="height: 20px;padding-top: 10px;"></div>
+        <div class="container-fluid" style="width:90%">
+            <main role="main" class="pb-3">
+                <div id="divPublicFacilitySearchValidationSummary" style="display: none" class="isa_success"></div>
+<div id="divPublicNurseAideSearch" style="display: none;">
+    <div style="text-align:center"> <h2>Nurse Aide Search</h2></div>
+
+    <fieldset id="publicFacilitynurseAideSearch" name="publicFacilitynurseAideSearch" aria-label="publicFacilitynurseAideSearch">
+        <legend>Nurse Aide Search</legend>
+
+
+
+
+        
+
+<div class="form-group row">
+    <div class=" col-lg-5">
+        <label class="col-form-label" style="font-weight: bold"> Search by Registry Number</label>
+
+    </div>
+</div>
+<div class="form-group row">
+    <div class=" col-lg-2">
+        <label class="col-form-label" for="RegistryNumber">Registry Number</label>
+
+        <span class="k-widget k-maskedtextbox form-control" style=""><input class="form-control k-textbox" data-val="true" data-val-length="The Registry Number cannot be more than 12 characters." data-val-length-max="12" id="RegistryNumber" name="RegistryNumber" value="" data-role="maskedtextbox" autocomplete="off" style="width: 100%;"><span class="k-icon k-i-warning"></span></span><script>kendo.syncReady(function(){jQuery("#RegistryNumber").kendoMaskedTextBox({"rules":{}});});</script>
+    </div>
+</div>
+<div class="form-group row">
+    <div class=" col-lg-8">
+        <label class="col-form-label">
+            * The Registry Number search option requires the full registry number to be entered.
+            The search result will return an exact match.
+        </label>
+
+    </div>
+</div>
+<div class="form-group row" style="font-weight:bold;text-align:center">
+    <div class=" col-lg-5">
+        <label class="col-form-label" style="font-weight: bold"> OR </label>
+
+    </div>
+</div>
+<div class="form-group row">
+    <div class=" col-lg-5">
+        <label class="col-form-label" style="font-weight: bold"> Search by Last Name AND First Name or last 4 digits of the SSN</label>
+
+    </div>
+</div>
+<div class="form-group row">
+    <div class="col-lg-2">
+        <label class="col-form-label" for="LastName">Last Name</label>
+
+        <span class="k-widget k-maskedtextbox form-control" style=""><input class="form-control k-textbox" data-val="true" data-val-length="The Last Name cannot be more than 50 characters." data-val-length-max="50" id="LastName" name="LastName" value="" data-role="maskedtextbox" autocomplete="off" style="width: 100%;"><span class="k-icon k-i-warning"></span></span><script>kendo.syncReady(function(){jQuery("#LastName").kendoMaskedTextBox({"rules":{}});});</script>
+    </div>
+
+    <div class="col-lg-3">
+        <label class="col-form-label" for="FirstName">First Name</label>
+
+        <span class="k-widget k-maskedtextbox form-control" style=""><input class="form-control k-textbox" data-val="true" data-val-length="The First Name cannot be more than 50 characters." data-val-length-max="50" id="FirstName" name="FirstName" value="" data-role="maskedtextbox" autocomplete="off" style="width: 100%;"><span class="k-icon k-i-warning"></span></span><script>kendo.syncReady(function(){jQuery("#FirstName").kendoMaskedTextBox({"rules":{}});});</script>
+    </div>
+
+    <div class="col-lg-2">
+        <label class="col-form-label" for="SSN">SSN (Last 4 Digits)</label>
+
+        <span class="k-widget k-maskedtextbox form-control" style=""><input class="form-control k-textbox" data-val="true" data-val-length="The Social Security Number cannot be more than 4 characters." data-val-length-max="4" id="SSN" name="SSN" value="" data-role="maskedtextbox" autocomplete="off" style="width: 100%;"><span class="k-icon k-i-warning"></span></span><script>kendo.syncReady(function(){jQuery("#SSN").kendoMaskedTextBox({"mask":"0000","unmaskOnPost":true,"rules":{}});});</script>
+    </div>
+</div>
+<div class="form-group row">
+    <div class=" col-lg-8">
+        <label class="col-form-label">
+            * The Last Name and First Name or SSN search option allows for partial search values to be entered.
+            The search results will return the closest matches for the values entered.
+        </label>
+
+    </div>
+</div>
+
+<script>
+    $(document).ready(function () {
+        $('#RegistryNumber').change(function () {         
+            Public.registryNumberChange();
+        });
+        $('#LastName').change(function () {
+            Public.otherChange();
+        });
+        $('#FirstName').change(function () {
+            Public.otherChange();
+        });
+        $('#SSN').change(function () {
+            Public.otherChange();
+        });
+
+    });
+</script>
+        <div class="form-group row">
+            <div class="col-sm-12 text-right">
+                <button id="btPublicNurseAideSearch" name="Search" onclick="Public.nurseAidesearch()" type="button" class="btn btn-primary">Search</button>
+                <button id="btPublicNurseAideReset" name="Reset" onclick="Public.nurseAidereset()" type="reset" class="btn btn-secondary">Reset</button>
+            </div>
+        </div>
+    </fieldset>
+</div>
+
+<div id="divpublicNurseAideSearchResultgrid" style="display: none;">
+    
+        <div style="text-align:center"> <h2>Search Results</h2></div>
+        <div id="publicNurseAideGrid" name="publicNurseAideGrid" data-role="grid" class="k-grid k-widget k-grid-display-block k-reorderable" style="">
+            
+            <columns>
+                <column>
+                <column>
+                <column>
+                <column>
+                <column>
+
+                <column>
+                    
+                </column>
+            </column></column></column></column></column></columns>
+
+            
+            
+            
+            
+        <div class="k-grid-header" style="padding-right: 0px;"><div class="k-grid-header-wrap k-auto-scrollable"><table role="grid"><colgroup><col style="width:150px"><col><col style="width:150px"><col><col></colgroup><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader" data-field="RegistryInternalId" aria-haspopup="true" rowspan="1" data-title="Nurse Aide Registry Id" data-index="0" id="fcad2074-f85b-4a4d-991c-6a9baf9e7ce6" style="display:none" class="k-header k-with-icon k-filterable" data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter" tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#">Nurse Aide Registry Id</a></th><th scope="col" role="columnheader" data-field="RegistryNumber" aria-haspopup="true" rowspan="1" data-title="Registry Number" data-index="1" id="3714640b-0ef9-40e6-8e35-a11f81d55253" class="k-header k-with-icon k-filterable" data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter" tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#">Registry Number</a></th><th scope="col" role="columnheader" data-field="Name" aria-haspopup="true" rowspan="1" data-title="Name" data-index="2" id="0acf004e-8558-40a2-932d-37797d572d48" class="k-header k-with-icon k-filterable" data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter" tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#">Name</a></th><th scope="col" role="columnheader" data-field="FacilityName" aria-haspopup="true" rowspan="1" data-title="LAST KNOWN EMPLOYER" data-index="3" id="a9b7c9b3-9a34-4f58-8adb-344e7264eefa" class="k-header k-with-icon k-filterable" data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter" tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#">LAST KNOWN EMPLOYER</a></th><th scope="col" role="columnheader" data-field="MailCity" aria-haspopup="true" rowspan="1" data-title="	EMPLOYER COUNTY" data-index="4" id="3f129843-0d0d-47aa-a614-20858609bba8" class="k-header k-with-icon k-filterable" data-role="columnsorter"><a class="k-grid-filter" href="#" title="Filter" aria-label="Filter" tabindex="-1"><span class="k-icon k-i-filter"></span></a><a class="k-link" href="#">	EMPLOYER COUNTY</a></th><th scope="col" id="7311038e-2c02-4689-81f6-0dfeeb24edf1" rowspan="1" data-index="5" class="k-header" data-role="droptarget">Actions</th></tr></thead></table></div></div><div class="k-grid-content k-auto-scrollable"><table role="grid" data-role="selectable" class="k-selectable"><colgroup><col style="width:150px"><col><col style="width:150px"><col><col></colgroup><tbody role="rowgroup"><tr class="k-master-row" data-uid="e58c7c87-4d2d-4282-85e9-ad225514c601" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">914011</td><td data-field="RegistryNumber" class="" role="gridcell">602826320624</td><td data-field="Name" class="" role="gridcell">IBURAKIPE OGINI</td><td data-field="FacilityName" class="" role="gridcell">MARIA JOSEPH LIVING CARE CENTER</td><td data-field="MailCity" class="" role="gridcell">DAYTON</td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="aa5a6ca3-d60f-41e6-abb8-7163e8b3388f" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">909146</td><td data-field="RegistryNumber" class="" role="gridcell">602785920324</td><td data-field="Name" class="" role="gridcell">IBRAHIM KONDEH</td><td data-field="FacilityName" class="" role="gridcell"></td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="01409010-b818-42f6-b16c-05ba0eaf4c15" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">906915</td><td data-field="RegistryNumber" class="" role="gridcell">602633071223</td><td data-field="Name" class="" role="gridcell">IBRAHIM ABUALKHEIR</td><td data-field="FacilityName" class="" role="gridcell">MILL RUN CARE CENTER</td><td data-field="MailCity" class="" role="gridcell">HILLIARD</td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="6c9fd702-302e-4c9b-a1e8-4964c8763500" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">395987</td><td data-field="RegistryNumber" class="" role="gridcell">602438420122</td><td data-field="Name" class="" role="gridcell">IBUKUNOLUWA ETUKUMOH</td><td data-field="FacilityName" class="" role="gridcell">TEMPORARY AGENCIES</td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="16ef8ad1-a5d8-4218-abdf-22a2d393702d" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">878770</td><td data-field="RegistryNumber" class="" role="gridcell">602308500721</td><td data-field="Name" class="" role="gridcell">IBRAHIM KURE</td><td data-field="FacilityName" class="" role="gridcell">HOME HEALTH AGENCIES</td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="6a4accd0-6aa9-4820-9c2a-4dfe6cbd4904" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">872475</td><td data-field="RegistryNumber" class="" role="gridcell">602283651220</td><td data-field="Name" class="" role="gridcell">IBRAHIM AHMED</td><td data-field="FacilityName" class="" role="gridcell"></td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="723e7504-0572-479d-8a2f-ae38339aa7c3" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">869449</td><td data-field="RegistryNumber" class="" role="gridcell">602244150820</td><td data-field="Name" class="" role="gridcell">IBRAHIM SALIFU</td><td data-field="FacilityName" class="" role="gridcell">NEW ALBANY CARE CENTER</td><td data-field="MailCity" class="" role="gridcell">COLUMBUS</td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="783dc0f9-f59d-4edb-ab5f-03a7cf589a67" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">888174</td><td data-field="RegistryNumber" class="" role="gridcell">601902080822</td><td data-field="Name" class="" role="gridcell">IBADO AHMED</td><td data-field="FacilityName" class="" role="gridcell"></td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="6dfd32e7-49c7-426c-9fdf-c860193ac1dd" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">205834</td><td data-field="RegistryNumber" class="" role="gridcell">501093210406</td><td data-field="Name" class="" role="gridcell">IBADA WARSAME</td><td data-field="FacilityName" class="" role="gridcell"></td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="aa901da2-5dce-4545-b9b3-225645a36bfa" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">264656</td><td data-field="RegistryNumber" class="" role="gridcell">501055291205</td><td data-field="Name" class="" role="gridcell">IBANA SINGLETON</td><td data-field="FacilityName" class="" role="gridcell">OHIO LIVING SARAH MOORE</td><td data-field="MailCity" class="" role="gridcell">DELAWARE</td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="23b12d9c-e654-47d9-8049-526d686bb6ef" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">624380</td><td data-field="RegistryNumber" class="" role="gridcell">401864620516</td><td data-field="Name" class="" role="gridcell">IBOLYA MARTIN</td><td data-field="FacilityName" class="" role="gridcell">LIFE CARE CENTER OF WESTLAKE</td><td data-field="MailCity" class="" role="gridcell">WESTLAKE</td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="66f597b0-598a-4e65-b5cc-fd133141220e" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">600004</td><td data-field="RegistryNumber" class="" role="gridcell">401820570116</td><td data-field="Name" class="" role="gridcell">IBRAHIM ABUBAKAR SADICK</td><td data-field="FacilityName" class="" role="gridcell">OHIO LIVING WESTMINSTER-THURBER</td><td data-field="MailCity" class="" role="gridcell">COLUMBUS</td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="b827cb81-4e3b-4f73-85d4-55cce48a6d6a" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">488026</td><td data-field="RegistryNumber" class="" role="gridcell">401699261114</td><td data-field="Name" class="" role="gridcell">IBRAHIM ADESOKAN</td><td data-field="FacilityName" class="" role="gridcell">SLOVENE HOME FOR THE AGED</td><td data-field="MailCity" class="" role="gridcell">CLEVELAND</td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="72209de4-d4da-421a-8774-01470cb69dfe" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">487386</td><td data-field="RegistryNumber" class="" role="gridcell">401693361014</td><td data-field="Name" class="" role="gridcell">IBETTE DEL VAL</td><td data-field="FacilityName" class="" role="gridcell"></td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="b4af7be1-33b3-4370-8ddc-5d6de91fb6a4" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">406895</td><td data-field="RegistryNumber" class="" role="gridcell">401588411113</td><td data-field="Name" class="" role="gridcell">IBRAHIM FALL</td><td data-field="FacilityName" class="" role="gridcell">OHIO LIVING WESTMINSTER-THURBER</td><td data-field="MailCity" class="" role="gridcell">COLUMBUS</td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="5eb66d84-03f4-41e6-b3c3-6d504833cd71" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">394283</td><td data-field="RegistryNumber" class="" role="gridcell">401458381112</td><td data-field="Name" class="" role="gridcell">IBRAHIM ELBATAWI</td><td data-field="FacilityName" class="" role="gridcell">HOME HEALTH AGENCIES</td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="276f923f-3a9c-44c6-a376-b151aba0cea7" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">242715</td><td data-field="RegistryNumber" class="" role="gridcell">401391310512</td><td data-field="Name" class="" role="gridcell">IBRAHIM SIDIBAY</td><td data-field="FacilityName" class="" role="gridcell">MISCELLANEOUS EMPLOYMENT</td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="f3134dc8-6673-4556-80e3-d88c680bed3d" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">379077</td><td data-field="RegistryNumber" class="" role="gridcell">401307031011</td><td data-field="Name" class="" role="gridcell">IBRAHIM JALLOH</td><td data-field="FacilityName" class="" role="gridcell">MISCELLANEOUS EMPLOYMENT</td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="fd919c5c-3816-4e30-b852-108836c8193a" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">370714</td><td data-field="RegistryNumber" class="" role="gridcell">401222960411</td><td data-field="Name" class="" role="gridcell">IBRAHIM BAH</td><td data-field="FacilityName" class="" role="gridcell">FRIENDSHIP VILLAGE OF DUBLIN</td><td data-field="MailCity" class="" role="gridcell">DUBLIN</td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="35bce52f-9840-4842-9690-c9c05717d893" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">346589</td><td data-field="RegistryNumber" class="" role="gridcell">400982110909</td><td data-field="Name" class="" role="gridcell">IBRAHIM ABUBAKR</td><td data-field="FacilityName" class="" role="gridcell"></td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="43a6dbdc-715a-4bd4-863c-ff389f4125c3" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">248489</td><td data-field="RegistryNumber" class="" role="gridcell">400475680405</td><td data-field="Name" class="" role="gridcell">IBRAHIM KANU</td><td data-field="FacilityName" class="" role="gridcell"></td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="6a4bb451-febd-46c6-973c-a1ce583a1bd9" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">233808</td><td data-field="RegistryNumber" class="" role="gridcell">400380660704</td><td data-field="Name" class="" role="gridcell">IBRAHIM BARRIE</td><td data-field="FacilityName" class="" role="gridcell">MISCELLANEOUS EMPLOYMENT</td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="5a970e52-d690-45a9-99cb-099fe98c4459" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">229435</td><td data-field="RegistryNumber" class="" role="gridcell">400351800404</td><td data-field="Name" class="" role="gridcell">IBRAHIM SANKOH</td><td data-field="FacilityName" class="" role="gridcell">CROWN POINTE CARE CENTER</td><td data-field="MailCity" class="" role="gridcell">COLUMBUS</td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="11beea30-ad58-4bb3-a543-4b27abb33e3c" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">206850</td><td data-field="RegistryNumber" class="" role="gridcell">400190331202</td><td data-field="Name" class="" role="gridcell">IBITEYE BALOGUN</td><td data-field="FacilityName" class="" role="gridcell">THE LAURELS OF KETTERING</td><td data-field="MailCity" class="" role="gridcell">KETTERING</td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="8515bd8b-1d3f-4513-8ab6-76d9dbf2c116" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">190583</td><td data-field="RegistryNumber" class="" role="gridcell">400055331201</td><td data-field="Name" class="" role="gridcell">IBRAHIM BANGURA</td><td data-field="FacilityName" class="" role="gridcell">COLUMBUS COLONY ELDERLY CARE</td><td data-field="MailCity" class="" role="gridcell">WESTERVILLE</td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="76d8642f-48ae-4c5a-8a77-ac6c8cd66f16" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">170341</td><td data-field="RegistryNumber" class="" role="gridcell">379010760600</td><td data-field="Name" class="" role="gridcell">IBRAHEEM NDONG</td><td data-field="FacilityName" class="" role="gridcell">FIRST COMMUNITY VILLAGE HEALTHCARE CTR</td><td data-field="MailCity" class="" role="gridcell">COLUMBUS</td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="194fb16a-7e16-4d71-b68c-c63d96e6112b" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">154999</td><td data-field="RegistryNumber" class="" role="gridcell">378534531099</td><td data-field="Name" class="" role="gridcell">IBOLYA POSA GORSKI</td><td data-field="FacilityName" class="" role="gridcell">BROADVIEW MULTI CARE CENTER</td><td data-field="MailCity" class="" role="gridcell">PARMA</td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="e23771ff-b3d5-4150-a6ff-85dc18a381cb" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">51507</td><td data-field="RegistryNumber" class="" role="gridcell">324650851195</td><td data-field="Name" class="" role="gridcell">IBRAHIM KANU</td><td data-field="FacilityName" class="" role="gridcell">THE LAURELS OF WALDEN PARK</td><td data-field="MailCity" class="" role="gridcell">COLUMBUS</td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="c1a81b59-018a-4589-9ebc-0144cdac07ba" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">796805</td><td data-field="RegistryNumber" class="" role="gridcell">323214660618</td><td data-field="Name" class="" role="gridcell">IBRAHIM KANDEH</td><td data-field="FacilityName" class="" role="gridcell">THE LAURELS OF WALDEN PARK</td><td data-field="MailCity" class="" role="gridcell">COLUMBUS</td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="1e71ef48-e861-4c5b-8128-7e5e3fd3b210" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">404876</td><td data-field="RegistryNumber" class="" role="gridcell">322036880913</td><td data-field="Name" class="" role="gridcell">IBIYEMI KOMOLAFE</td><td data-field="FacilityName" class="" role="gridcell"></td><td data-field="MailCity" class="" role="gridcell"></td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-master-row" data-uid="3f6799a2-5507-464e-b5fc-ffcf28c0c777" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">623825</td><td data-field="RegistryNumber" class="" role="gridcell">320971380516</td><td data-field="Name" class="" role="gridcell">IBELSA GONZALEZ</td><td data-field="FacilityName" class="" role="gridcell">HERITAGESPRING HEALTHCARE CENTER OF WEST CHESTER</td><td data-field="MailCity" class="" role="gridcell">WEST CHESTER</td><td class="k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr><tr class="k-alt k-master-row" data-uid="4086a57e-992f-428f-bd15-8f9da6db8741" role="row"><td class="primary-key" style="display:none" data-field="RegistryInternalId" role="gridcell">48164</td><td data-field="RegistryNumber" class="" role="gridcell">320049210995</td><td data-field="Name" class="" role="gridcell">IBRAHIM KALOKO</td><td data-field="FacilityName" class="" role="gridcell">THE LAURELS OF WALDEN PARK</td><td data-field="MailCity" class="" role="gridcell">COLUMBUS</td><td class="k-command-cell k-command-cell" role="gridcell"><a role="button" class="k-button k-button-icontext btnTooltip k-grid-Details" href="#">Details</a></td></tr></tbody></table></div><div class="k-pager-wrap k-grid-pager k-widget k-floatwrap k-pager-sm" data-role="pager"><a href="#" aria-label="Go to the first page" title="Go to the first page" class="k-link k-pager-nav k-pager-first k-state-disabled" data-page="1" tabindex="-1"><span class="k-icon k-i-arrow-end-left"></span></a><a href="#" aria-label="Go to the previous page" title="Go to the previous page" class="k-link k-pager-nav k-state-disabled" data-page="1" tabindex="-1"><span class="k-icon k-i-arrow-60-left"></span></a><div class="k-pager-numbers-wrap"><select class="k-dropdown" aria-label="dropdown1" title="dropdown1"><option value="1" selected="selected">1</option></select><ul class="k-pager-numbers"><li><span class="k-link k-state-selected">1</span></li></ul></div><a href="#" aria-label="Go to the next page" title="Go to the next page" class="k-link k-pager-nav k-state-disabled" data-page="1" tabindex="-1"><span class="k-icon k-i-arrow-60-right"></span></a><a href="#" aria-label="Go to the last page" title="Go to the last page" class="k-link k-pager-nav k-pager-last k-state-disabled" data-page="1" tabindex="-1"><span class="k-icon k-i-arrow-end-right"></span></a><span class="k-pager-sizes k-label"><span title="dropdown1" class="k-widget k-dropdown" unselectable="on" role="listbox" aria-haspopup="true" aria-expanded="false" tabindex="0" aria-owns="ecf06e43-5c23-4e06-a944-0c68a3189558_listbox" aria-live="polite" aria-disabled="false" aria-readonly="false" aria-busy="false" aria-label="dropdown1" aria-activedescendant="7e6977cd-a542-45ab-aff2-0551b5b5865d" style=""><span unselectable="on" class="k-dropdown-wrap k-state-default"><span unselectable="on" class="k-input">200</span><span unselectable="on" class="k-select" aria-label="select"><span class="k-icon k-i-arrow-60-down"></span></span></span><select data-role="dropdownlist" aria-label="200" style="display: none;"><option value="20">20</option><option value="30">30</option><option value="40">40</option><option value="50">50</option><option value="100">100</option><option value="200">200</option></select></span>items per page</span><a href="#" class="k-pager-refresh k-link" title="Refresh" aria-label="Refresh"><span class="k-icon k-i-reload"></span></a><span class="k-pager-info k-label">1 - 32 of 32 items</span></div></div><script>kendo.syncReady(function(){jQuery("#publicNurseAideGrid").kendoGrid({"pageable":{"buttonCount":10,"refresh":true,"pageSizes":[20,30,40,50,100,200]},"reorderable":true,"sortable":true,"selectable":"true","filterable":true,"columns":[{"field":"RegistryInternalId","title":"Nurse Aide Registry Id","attributes":{"class":"primary-key"},"hidden":true},{"field":"RegistryNumber","title":"Registry Number","width":150},{"field":"Name","title":"Name"},{"field":"FacilityName","title":"LAST KNOWN EMPLOYER","width":150},{"field":"MailCity","title":"\tEMPLOYER COUNTY"},{"command":[{"name":"Details","className":"btnTooltip","text":"Details","click":function(e){Public.openPublicNurseAideDetails(e, 'RegistryInternalId')}}],"title":"Actions"}],"dataSource":{"page":1,"pageSize":10,"schema":{"data":"Data","errors":"Errors","total":"Total"},"serverAggregates":true,"serverFiltering":true,"serverGrouping":true,"serverPaging":true,"serverSorting":true,"transport":{"read":{"type":"post","url":"/Public/PublicNurseAideSearch_Read","data":Public.publicNurseAidesearchGridData}},"type":(function(){if(kendo.data.transports['aspnetmvc-ajax']){return 'aspnetmvc-ajax';} else{throw new Error('The kendo.aspnetmvc.min.js script is not included.');}})()}});});</script>
+ 
+</div>
+<div id="divpublicNurseAideSearchResult" style=""><input type="hidden" data-val="true" data-val-number="The field RegistryInternalId must be a number." data-val-required="The RegistryInternalId field is required." id="RegistryInternalId" name="RegistryInternalId" value="914011.00">
+<input type="hidden" id="FacilityID" name="FacilityID" value="OH00620">
+<fieldset id="publicNurseAidedetails">
+    <div style="text-align:center"> <h2>Search Results</h2></div>
+    <div class="form-group row">
+        <div class="col-sm-12 text-right">
+            <button id="btPublicNurseAideSearch" name="NewSearch" onclick="Public.newNurseAidesearch()" type="button" class="btn btn-primary">New Search</button>
+            <button id="btNurseAideShowListResults" name="ShowList" onclick="Public.NurseAideShowListResults()" type="reset" class="btn btn-secondary">Show List Results</button>
+            <button id="btPublicFacilityPrint" name="Print" onclick="Public.printPublicNurseAideReportPdf('/Public/PrintPublicNurseAideReport?registryNumber=602826320624')" type="reset" class="btn btn-secondary">Printer Friendly Version </button>
+        </div>
+    </div>
+    
+        <fieldset id="publicNurseAide">
+
+
+        <legend> Nurse Aide Details</legend>
+
+
+        <div class="row pb-1">
+            <div class="col-sm-3 pb-1">
+                <label class="control-label" style="font-weight: bold;" for="Name">Registry Number:</label>
+                <span>602826320624</span>
+
+            </div>
+
+        </div>
+        <div class="row pb-1">
+            <div class="col-sm-3 pb-1">
+                <label class="control-label" style="font-weight: bold;" for="Name">Name:</label>
+                <span>IBURAKIPE OGINI</span>
+
+            </div>
+
+        </div>
+        <div class="row pb-1">
+            <div class="col-sm-3 pb-1">
+                <label class="control-label" style="font-weight: bold;" for="Name">Last Known Employer:</label>
+                <span>MARIA JOSEPH LIVING CARE CENTER</span>
+
+            </div>
+
+        </div>
+        <div class="row pb-1">
+            <div class="col-sm-3 pb-1">
+                <label class="control-label" style="font-weight: bold;" for="Name">Employer County:</label>
+                <span>MONTGOMERY</span>
+
+            </div>
+
+        </div>
+        <div class="row pb-1">
+            <div class="col-sm-3 pb-1">
+                <label class="control-label" style="font-weight: bold;" for="Name">Original Approval Date:</label>
+                <span>6/15/2024</span>
+
+            </div>
+
+        </div>
+        <div class="row pb-1">
+            <div class="col-sm-3 pb-1">
+                <label class="control-label" style="font-weight: bold;" for="Name">Expires:</label>
+                <span>4/30/2027</span>
+
+            </div>
+
+        </div>
+        <div class="row pb-1">
+            <div class="col-sm-3 pb-1">
+                <label class="control-label" style="font-weight: bold;" for="Name">Eligible to Work:</label>
+                <span style="color:black;">YES</span>
+
+            </div>
+
+        </div>
+        <div class="row pb-1">
+            <div class="col-sm-3 pb-1">
+                <label class="control-label" style="font-weight: bold;" for="Name">Registry Status:</label>
+            <span style="color:black;">IN Good Standing</span>
+
+            </div>
+
+        </div>
+        <div class="row pb-1">
+            <div class="col-sm-12 pb-1">
+
+                <span style="color:red;"></span>
+
+            </div>
+
+        </div>
+    </fieldset>
+   
+
+    <fieldset>
+        <div class="row pb-1">
+            <div class="col-sm-12 pb-1">
+                <span>
+                    All candidates are required to pass the written/oral and skills competency examination in order to be placed
+                    on the registry. As of January 1, 1990, the Ohio Nurse Aide Training and Competency Evaluation Program (NATCEP)
+                    requires a minimum of 75 hours which includes 16 hours of classroom instruction and 59 hours of combination
+                    of classroom and clinical experience in order to work in Ohio’s Long Term Care Facilities.
+                </span>
+
+            </div>
+        </div>
+    </fieldset>
+</fieldset>
+</div>
+
+<script>
+
+
+
+    $(document).ready(function () {
+        var i = 1;
+        $(".k-dropdown").attr({
+            "aria-label": "dropdown" + i,
+            "title": "dropdown" + i
+        });
+
+
+    });
+
+</script>
+            </main>
+        </div>
+    </div>
+
+    
+    <footer class="footer-stlye">Ohio Department of Health, 246 N. High St, Columbus, Ohio 43215</footer>
+
+
+<style>
+    .footer-stlye
+    {
+        text-align:center
+    }
+</style>
+<script type="text/javascript">
+        var appRoot = '/';
+
+        setTimeout(function () {
+            var curdmessage = $(".isa_success");
+            if (curdmessage.length > 0) {
+                curdmessage.hide();
+            }
+        }, 5000);
+        $(document).ready(function () {
+           ShowHideBanner();
+        });
+
+
+        $.ajaxSetup({
+            beforeSend: function (xhdr) {
+                if (this.type == "POST")
+                {
+                    xhdr.setRequestHeader("RequestVerificationToken",
+
+                        $('[name=__RequestVerificationToken]').val());
+                }
+
+
+            }
+        });
+
+</script><div class="k-list-container k-popup k-group k-reset" id="ecf06e43-5c23-4e06-a944-0c68a3189558-list" data-role="popup" aria-hidden="true" style="display: none; position: absolute;"><div class="k-group-header" style="display:none"></div><div class="k-list-scroller" unselectable="on"><ul unselectable="on" class="k-list k-reset" tabindex="-1" aria-hidden="true" id="ecf06e43-5c23-4e06-a944-0c68a3189558_listbox" aria-live="off" data-role="staticlist" role="listbox"><li tabindex="-1" role="option" unselectable="on" class="k-item" aria-selected="false" data-offset-index="0">20</li><li tabindex="-1" role="option" unselectable="on" class="k-item" aria-selected="false" data-offset-index="1">30</li><li tabindex="-1" role="option" unselectable="on" class="k-item" aria-selected="false" data-offset-index="2">40</li><li tabindex="-1" role="option" unselectable="on" class="k-item" aria-selected="false" data-offset-index="3">50</li><li tabindex="-1" role="option" unselectable="on" class="k-item" aria-selected="false" data-offset-index="4">100</li><li tabindex="-1" role="option" unselectable="on" class="k-item k-state-focused k-state-selected" aria-selected="true" data-offset-index="5" id="7e6977cd-a542-45ab-aff2-0551b5b5865d">200</li></ul></div><div class="k-nodata" style="display:none"><div>No data found.</div></div></div><div class="k-overlay" style="display: none; z-index: 10002; opacity: 0;"></div><div class="k-widget k-window k-state-focused" data-role="draggable" style="visibility: visible; padding-top: 31px; min-width: 30%; min-height: 50px; max-width: 50%; display: none; left: 477.75px; top: 366px; z-index: 10003; transform: scale(0.7);"><div class="k-window-titlebar" style="margin-top: -31px;"><span class="k-window-title" id="globalAlertWindow_wnd_title">Public Nurse Aide Search</span><div class="k-window-actions"></div></div><div id="globalAlertWindow" data-role="window" class="k-window-content" tabindex="0" role="dialog" aria-labelledby="globalAlertWindow_wnd_title" style=""><table cellpadding="0" cellspacing="0"><tbody><tr><td><div class="alert_warning"></div></td><td><div class="alert-text"> <b style="font-size:19px">Special Note: THE INFORMATION ACCESSIBLE FROM THIS PAGE IS NOT INTENDED FOR LONG TERM CARE FACILITIES REQUIRED BY OAC 3701-17-07.3 TO VERIFY THE STATUS OF A CERTIFIED NURSE AIDE </b> <br><br>Information about nurse aides meeting certification requirements is accurate at the time of initial certification.However, nurse aides are not required to notify the Ohio Department of Health about changes in their information, such as a name change due to marriage or divorce.This system is intended as a convenience to the residents of Ohio for the purpose of obtaining public record information regarding certified nurse aides.No warranty or guarantee is provided or implied through the availability of this system, and no certification of authenticity can be assumed regarding the accuracy of the information provided by the system.Public users will need to use other information sources in connection with the information available from this website to verify the identity of any person listed.<br> <br><p style="font-size:17px;font-style:italic">If you are performing this inquiry on behalf of a Long- Term Care facility, please provide your seven digit Facility ID <a href="../Public/PublicFacilitySearch"> here </a> before proceeding.</p></div></td></tr></tbody></table><div style="float:right;padding:10px"><input class="btn btn-primary" type="button" id="btnContinue" onclick="GlobalAlertDialogClose('Continue' , '' ) " value="Continue">&nbsp;</div></div></div></body></html>
